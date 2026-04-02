@@ -1,0 +1,106 @@
+# generated: 2026-04-02 09:03
+# project: bmad
+# project_key: NOKEY
+# tracking_system: file-system
+# story_location: "{story_location}"
+
+# STATUS DEFINITIONS:
+# ==================
+# Epic Status:
+#   - backlog: Epic not yet started
+#   - in-progress: Epic actively being worked on
+#   - done: All stories in epic completed
+#
+# Epic Status Transitions:
+#   - backlog → in-progress: Automatically when first story is created (via create-story)
+#   - in-progress → done: Manually when all stories reach 'done' status
+#
+# Story Status:
+#   - backlog: Story only exists in epic file
+#   - ready-for-dev: Story file created in stories folder
+#   - in-progress: Developer actively working on implementation
+#   - review: Ready for code review (via Dev's code-review workflow)
+#   - done: Story completed
+#
+# Retrospective Status:
+#   - optional: Can be completed but not required
+#   - done: Retrospective has been completed
+#
+# WORKFLOW NOTES:
+# ===============
+# - Epic transitions to 'in-progress' automatically when first story is created
+# - Stories can be worked in parallel if team capacity allows
+# - SM typically creates next story after previous one is 'done' to incorporate learnings
+# - Dev moves story to 'review', then runs code-review (fresh context, different LLM recommended)
+
+generated: 2026-04-02 09:03
+project: bmad
+project_key: NOKEY
+tracking_system: file-system
+story_location: implementation-artifacts
+
+development_status:
+  # Epic 1: Authentication & Authorization
+  epic-1: ready-for-dev
+  1-1-user-registration-login: ready-for-dev
+  1-2-session-management: ready-for-dev
+  1-3-role-based-access-control: ready-for-dev
+  1-4-logout: ready-for-dev
+  epic-1-retrospective: optional
+
+  # Epic 2: File Management
+  epic-2: ready-for-dev
+  2-1-file-upload: ready-for-dev
+  2-2-file-download: ready-for-dev
+  2-3-file-deletion: ready-for-dev
+  2-4-large-file-handling: backlog
+  epic-2-retrospective: optional
+
+  # Epic 3: Moderation Workflow
+  epic-3: ready-for-dev
+  3-1-pending-status: ready-for-dev
+  3-2-admin-pending-list: ready-for-dev
+  3-3-approve-file: ready-for-dev
+  3-4-reject-file: ready-for-dev
+  3-5-status-tracking: ready-for-dev
+  3-6-restricted-access: backlog
+  epic-3-retrospective: optional
+
+  # Epic 4: File Sharing
+  epic-4: ready-for-dev
+  4-1-share-file-with-users: ready-for-dev
+  4-2-view-shared-files: backlog
+  4-3-shared-files-in-list: backlog
+  epic-4-retrospective: optional
+
+  # Epic 5: Search & Discovery
+  epic-5: backlog
+  5-1-search-by-name: backlog
+  5-2-filter-by-status: backlog
+  5-3-admin-filter-by-uploader: backlog
+  5-4-admin-filter-by-date: backlog
+  5-5-search-performance: backlog
+  epic-5-retrospective: optional
+
+  # Epic 6: Network-Aware Transfer
+  epic-6: ready-for-dev
+  6-1-lan-detection: ready-for-dev
+  6-2-lan-routing: backlog
+  6-3-internet-routing: backlog
+  6-4-performance-optimization: backlog
+  epic-6-retrospective: optional
+
+  # Epic 7: Real-time Notifications
+  epic-7: ready-for-dev
+  7-1-approval-notification: ready-for-dev
+  7-2-rejection-notification: ready-for-dev
+  7-3-real-time-delivery: backlog
+  7-4-connection-stability: backlog
+  epic-7-retrospective: optional
+
+  # Epic 8: User Dashboard
+  epic-8: backlog
+  8-1-user-file-list: backlog
+  8-2-shared-files-view: backlog
+  8-3-pending-status-view: backlog
+  epic-8-retrospective: optional
